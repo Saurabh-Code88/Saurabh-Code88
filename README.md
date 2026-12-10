@@ -29,7 +29,7 @@ and AI-enabled developer tools.
 
 <br/>
 
-<a href="https://github.com/Saurabh-Code88/Portfolio">
+<a href="https://github.com/Saurabh-Code88/Portfolio](https://portfolio-indol-gamma-63.vercel.app">
 <img src="https://img.shields.io/badge/PORTFOLIO-e8a045?style=flat&logo=github&logoColor=1a0a00"/>
 </a>
 
@@ -228,6 +228,44 @@ An immersive space-themed developer portfolio.
 
 ---
 
+## `tech_stack`
+
+<div align="center">
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="middle">
+<b>Languages</b><br/>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark" height="40"/>
+</td>
+<td width="50%" align="center" valign="middle">
+<b>Backend & APIs</b><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" height="40"/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="middle">
+<b>Databases & Infrastructure</b><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,docker&theme=dark&perline=8" height="40"/>
+</td>
+<td width="50%" align="center" valign="middle">
+<b>Frontend & Creative Web</b><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,threejs,tailwind,html,css&theme=dark&perline=8" height="40"/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="middle">
+<b>Artificial Intelligence & Machine Learning</b><br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" height="40"/>
+</td>
+<td width="50%" align="center" valign="middle">
+<b>Developer Tools</b><br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode,vercel&theme=dark&perline=8" height="40"/>
+</td>
+</tr>
+</table>
+</div>
+----------
+
 ## `research`
 
 <div align="center">
@@ -271,43 +309,6 @@ domain:
 - Developed an interactive React and Recharts dashboard to visualize comparative NMSE results across datasets.
 
 ---
-
-## `tech_stack`
-
-<div align="center">
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="middle">
-<b>Languages</b><br/>
-<img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark" height="40"/>
-</td>
-<td width="50%" align="center" valign="middle">
-<b>Backend & APIs</b><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" height="40"/>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="middle">
-<b>Databases & Infrastructure</b><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,docker&theme=dark&perline=8" height="40"/>
-</td>
-<td width="50%" align="center" valign="middle">
-<b>Frontend & Creative Web</b><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,threejs,tailwind,html,css&theme=dark&perline=8" height="40"/>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="middle">
-<b>Artificial Intelligence & Machine Learning</b><br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" height="40"/>
-</td>
-<td width="50%" align="center" valign="middle">
-<b>Developer Tools</b><br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode,vercel&theme=dark&perline=8" height="40"/>
-</td>
-</tr>
-</table>
-</div>
 
 ---
 
