@@ -29,7 +29,7 @@ and AI-enabled developer tools.
 
 <br/>
 
-<a href="https://github.com/Saurabh-Code88/Portfolio](https://portfolio-indol-gamma-63.vercel.app">
+<a href="https://portfolio-indol-gamma-63.vercel.app/">
 <img src="https://img.shields.io/badge/PORTFOLIO-e8a045?style=flat&logo=github&logoColor=1a0a00"/>
 </a>
 
@@ -265,10 +265,7 @@ domain:
 <a href="https://x.com/pramanik_codes">
   <img src="https://cdn.simpleicons.org/x/e8a045" width="32" height="32"/>
 </a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://leetcode.com/u/PRAMANIKSAURABH/">
-  <img src="https://cdn.simpleicons.org/leetcode/e8a045" width="36" height="36"/>
-</a>
+
 &nbsp;&nbsp;&nbsp;
 <a href="mailto:saurabh.work85@gmail.com">
   <img src="https://cdn.simpleicons.org/gmail/e8a045" width="36" height="36"/>
