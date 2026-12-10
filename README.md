@@ -261,15 +261,7 @@ domain:
 <a href="https://www.linkedin.com/in/saurabh-pramanik-41a6211b1/">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36"/>
 </a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://x.com/pramanik_codes">
-  <img src="https://cdn.simpleicons.org/x/e8a045" width="32" height="32"/>
-</a>
 
-&nbsp;&nbsp;&nbsp;
-<a href="mailto:saurabh.work85@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail/e8a045" width="36" height="36"/>
-</a>
 
 <br/><br/>
 
@@ -277,7 +269,7 @@ domain:
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1000&color=E8A045&center=true&vCenter=true&width=600&height=28&lines=HOPE+IS+A+GOOD+THING"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=E8A045&center=true&vCenter=true&width=600&height=36&lines=HOPE+IS+A+GOOD+THING"/>
 
 </div>
 
