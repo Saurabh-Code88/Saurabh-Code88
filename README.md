@@ -37,7 +37,6 @@ and AI-enabled developer tools.
 </div>
 
 ---
-
 ## `featured_projects`
 
 <table>
@@ -157,65 +156,6 @@ Real-time collaborative development with conflict-free synchronization.
 
 </td>
 </tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-<sub>05 / DISTRIBUTED SYSTEMS</sub>
-
-### `url-shortener`
-
-**Distributed URL Shortener**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-e8a045?style=flat&logo=postgresql&logoColor=1a0a00)
-![Redis](https://img.shields.io/badge/Redis-c47a20?style=flat&logo=redis&logoColor=1a0a00)
-![Prisma](https://img.shields.io/badge/Prisma-a05c10?style=flat&logo=prisma&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-7a3d00?style=flat&logo=nodedotjs&logoColor=white)
-
-Cache-first URL shortening service designed for horizontal scaling.
-
-</div>
-
-- Redis-backed caching architecture
-- PostgreSQL persistence with Prisma
-- IP-based rate limiting middleware
-- Stateless service design
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-<sub>06 / CREATIVE ENGINEERING</sub>
-
-### `portfolio`
-
-**Cinematic Interactive Web Experience**
-
-![Next.js](https://img.shields.io/badge/Next.js-e8a045?style=flat&logo=nextdotjs&logoColor=1a0a00)
-![Three.js](https://img.shields.io/badge/Three.js-c47a20?style=flat&logo=threedotjs&logoColor=1a0a00)
-![TypeScript](https://img.shields.io/badge/TypeScript-a05c10?style=flat&logo=typescript&logoColor=white)
-![Motion](https://img.shields.io/badge/Motion-7a3d00?style=flat)
-
-An immersive space-themed developer portfolio.
-
-</div>
-
-- Interactive 3D environments with React Three Fiber
-- Cinematic navigation and motion design
-- Responsive layouts and accessibility fallbacks
-- Automated testing and performance optimization
-
-<div align="center">
-
-[![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/Portfolio)
-
-</div>
-
-</td>
-</tr>
 </table>
 
 <div align="center">
@@ -225,7 +165,6 @@ An immersive space-themed developer portfolio.
 </a>
 
 </div>
-
 ---
 
 ## `tech_stack`
@@ -264,7 +203,7 @@ An immersive space-themed developer portfolio.
 </tr>
 </table>
 </div>
-----------
+
 
 ## `research`
 
