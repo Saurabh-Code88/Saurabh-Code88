@@ -24,8 +24,6 @@ AI & Backend Engineering · Full-Stack Development
 Building intelligent applications, reliable backend systems<br/>
 and AI-enabled developer tools.
 
-Interested in agentic AI, distributed systems<br/>
-and product engineering.
 
 </b>
 
