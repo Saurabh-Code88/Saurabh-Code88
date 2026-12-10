@@ -60,7 +60,7 @@ Intelligent job discovery, semantic matching and application workflows.
 
 </div>
 
-- Semantic matching with vector embeddings
+-RAG Based Semantic matching with vector embeddings
 - Resume-driven job recommendations
 - Browser automation using Playwright
 - LLM-assisted application personalization
