@@ -32,7 +32,7 @@ and product engineering.
 <br/>
 
 <a href="https://github.com/Saurabh-Code88/Portfolio">
-<img src="https://img.shields.io/badge/PORTFOLIO-e8a045?style=for-the-badge&logo=github&logoColor=1a0a00"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-e8a045?style=flat&logo=github&logoColor=1a0a00"/>
 </a>
 
 
@@ -54,10 +54,10 @@ and product engineering.
 
 **AI-Powered Job Discovery Engine**
 
-![Node.js](https://img.shields.io/badge/Node.js-e8a045?style=flat-square&logo=nodedotjs&logoColor=1a0a00)
-![pgvector](https://img.shields.io/badge/pgvector-c47a20?style=flat-square&logo=postgresql&logoColor=1a0a00)
-![Playwright](https://img.shields.io/badge/Playwright-a05c10?style=flat-square&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-7a3d00?style=flat-square&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-e8a045?style=flat&logo=nodedotjs&logoColor=1a0a00)
+![pgvector](https://img.shields.io/badge/pgvector-c47a20?style=flat&logo=postgresql&logoColor=1a0a00)
+![Playwright](https://img.shields.io/badge/Playwright-a05c10?style=flat&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-7a3d00?style=flat&logoColor=white)
 
 Intelligent job discovery, semantic matching and application workflows.
 
@@ -70,7 +70,7 @@ Intelligent job discovery, semantic matching and application workflows.
 
 <div align="center">
 
-[![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat-square&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/GhostApply)
+[![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/GhostApply)
 
 </div>
 
@@ -85,9 +85,9 @@ Intelligent job discovery, semantic matching and application workflows.
 
 **AI Customer Support Agent**
 
-![AI](https://img.shields.io/badge/Conversational_AI-e8a045?style=flat-square&logoColor=1a0a00)
-![LLM](https://img.shields.io/badge/LLM-c47a20?style=flat-square)
-![Backend](https://img.shields.io/badge/Backend-a05c10?style=flat-square)
+![AI](https://img.shields.io/badge/Conversational_AI-e8a045?style=flat&logoColor=1a0a00)
+![LLM](https://img.shields.io/badge/LLM-c47a20?style=flat)
+![Backend](https://img.shields.io/badge/Backend-a05c10?style=flat)
 
 AI-enabled conversational support for customer-facing applications.
 
@@ -100,7 +100,7 @@ AI-enabled conversational support for customer-facing applications.
 
 <div align="center">
 
-[![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat-square&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/AI-customer-support)
+[![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/AI-customer-support)
 
 </div>
 
@@ -118,10 +118,10 @@ AI-enabled conversational support for customer-facing applications.
 
 **Asynchronous AI Code Review**
 
-![Node.js](https://img.shields.io/badge/Node.js-e8a045?style=flat-square&logo=nodedotjs&logoColor=1a0a00)
-![Redis](https://img.shields.io/badge/Bull_Redis-c47a20?style=flat-square&logo=redis&logoColor=1a0a00)
-![SSE](https://img.shields.io/badge/SSE-a05c10?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-7a3d00?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-e8a045?style=flat&logo=nodedotjs&logoColor=1a0a00)
+![Redis](https://img.shields.io/badge/Bull_Redis-c47a20?style=flat&logo=redis&logoColor=1a0a00)
+![SSE](https://img.shields.io/badge/SSE-a05c10?style=flat)
+![OpenAI](https://img.shields.io/badge/OpenAI-7a3d00?style=flat)
 
 Asynchronous AI-powered code analysis with real-time feedback.
 
@@ -143,10 +143,10 @@ Asynchronous AI-powered code analysis with real-time feedback.
 
 **Collaborative Coding Environment**
 
-![Yjs](https://img.shields.io/badge/Yjs_CRDT-e8a045?style=flat-square&logoColor=1a0a00)
-![Socket.io](https://img.shields.io/badge/Socket.io-c47a20?style=flat-square&logo=socketdotio&logoColor=1a0a00)
-![Judge0](https://img.shields.io/badge/Judge0-a05c10?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-7a3d00?style=flat-square)
+![Yjs](https://img.shields.io/badge/Yjs_CRDT-e8a045?style=flat&logoColor=1a0a00)
+![Socket.io](https://img.shields.io/badge/Socket.io-c47a20?style=flat&logo=socketdotio&logoColor=1a0a00)
+![Judge0](https://img.shields.io/badge/Judge0-a05c10?style=flat)
+![Groq](https://img.shields.io/badge/Groq-7a3d00?style=flat)
 
 Real-time collaborative development with conflict-free synchronization.
 
@@ -171,10 +171,10 @@ Real-time collaborative development with conflict-free synchronization.
 
 **Distributed URL Shortener**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-e8a045?style=flat-square&logo=postgresql&logoColor=1a0a00)
-![Redis](https://img.shields.io/badge/Redis-c47a20?style=flat-square&logo=redis&logoColor=1a0a00)
-![Prisma](https://img.shields.io/badge/Prisma-a05c10?style=flat-square&logo=prisma&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-7a3d00?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-e8a045?style=flat&logo=postgresql&logoColor=1a0a00)
+![Redis](https://img.shields.io/badge/Redis-c47a20?style=flat&logo=redis&logoColor=1a0a00)
+![Prisma](https://img.shields.io/badge/Prisma-a05c10?style=flat&logo=prisma&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-7a3d00?style=flat&logo=nodedotjs&logoColor=white)
 
 Cache-first URL shortening service designed for horizontal scaling.
 
@@ -196,10 +196,10 @@ Cache-first URL shortening service designed for horizontal scaling.
 
 **Cinematic Interactive Web Experience**
 
-![Next.js](https://img.shields.io/badge/Next.js-e8a045?style=flat-square&logo=nextdotjs&logoColor=1a0a00)
-![Three.js](https://img.shields.io/badge/Three.js-c47a20?style=flat-square&logo=threedotjs&logoColor=1a0a00)
-![TypeScript](https://img.shields.io/badge/TypeScript-a05c10?style=flat-square&logo=typescript&logoColor=white)
-![Motion](https://img.shields.io/badge/Motion-7a3d00?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-e8a045?style=flat&logo=nextdotjs&logoColor=1a0a00)
+![Three.js](https://img.shields.io/badge/Three.js-c47a20?style=flat&logo=threedotjs&logoColor=1a0a00)
+![TypeScript](https://img.shields.io/badge/TypeScript-a05c10?style=flat&logo=typescript&logoColor=white)
+![Motion](https://img.shields.io/badge/Motion-7a3d00?style=flat)
 
 An immersive space-themed developer portfolio.
 
@@ -212,7 +212,7 @@ An immersive space-themed developer portfolio.
 
 <div align="center">
 
-[![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat-square&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/Portfolio)
+[![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/Portfolio)
 
 </div>
 
@@ -223,7 +223,7 @@ An immersive space-themed developer portfolio.
 <div align="center">
 
 <a href="https://github.com/Saurabh-Code88?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-1a0a00?style=for-the-badge&logo=github&logoColor=e8a045"/>
+<img src="https://img.shields.io/badge/Explore_All_Repositories-1a0a00?style=flat&logo=github&logoColor=e8a045"/>
 </a>
 
 </div>
@@ -234,16 +234,16 @@ An immersive space-themed developer portfolio.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/ICMLDE_5.0-ACCEPTED-e8a045?style=for-the-badge&labelColor=1a0a00"/>
+<img src="https://img.shields.io/badge/ICMLDE_5.0-ACCEPTED-e8a045?style=flat&labelColor=1a0a00"/>
 
 ### Cross-Stack Reproduction of a Quantum Elman Neural Network for Stock Closing-Price Prediction: Classical ENN, Qiskit, and Q#
 
 **Accepted for publication in Elsevier's Procedia Computer Science**
 
-![Quantum ML](https://img.shields.io/badge/Quantum_ML-e8a045?style=flat-square&logoColor=1a0a00)
-![Qiskit](https://img.shields.io/badge/IBM_Qiskit-c47a20?style=flat-square&logo=qiskit&logoColor=white)
-![Qsharp](https://img.shields.io/badge/Microsoft_Q%23-a05c10?style=flat-square)
-![Python](https://img.shields.io/badge/Python-7a3d00?style=flat-square&logo=python&logoColor=white)
+![Quantum ML](https://img.shields.io/badge/Quantum_ML-e8a045?style=flat&logoColor=1a0a00)
+![Qiskit](https://img.shields.io/badge/IBM_Qiskit-c47a20?style=flat&logo=qiskit&logoColor=white)
+![Qsharp](https://img.shields.io/badge/Microsoft_Q%23-a05c10?style=flat)
+![Python](https://img.shields.io/badge/Python-7a3d00?style=flat&logo=python&logoColor=white)
 
 </div>
 
@@ -277,56 +277,38 @@ domain:
 ## `tech_stack`
 
 <div align="center">
-
-<b>Languages</b>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark"/>
-
-<br/><br/>
-
-<b>Backend & APIs</b>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
-
-<br/><br/>
-
-<b>Databases & Infrastructure</b>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,docker&theme=dark&perline=8"/>
-
-<br/><br/>
-
-<b>Frontend & Creative Web</b>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,threejs,tailwind,html,css&theme=dark&perline=8"/>
-
-<br/><br/>
-
-<b>Artificial Intelligence & Machine Learning</b>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
-
-<br/><br/>
-
-
-<br/><br/>
-
-<b>Developer Tools</b>
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode,vercel&theme=dark&perline=8"/>
-
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="middle">
+<b>Languages</b><br/>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark" height="40"/>
+</td>
+<td width="50%" align="center" valign="middle">
+<b>Backend & APIs</b><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" height="40"/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="middle">
+<b>Databases & Infrastructure</b><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,docker&theme=dark&perline=8" height="40"/>
+</td>
+<td width="50%" align="center" valign="middle">
+<b>Frontend & Creative Web</b><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,threejs,tailwind,html,css&theme=dark&perline=8" height="40"/>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="middle">
+<b>Artificial Intelligence & Machine Learning</b><br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" height="40"/>
+</td>
+<td width="50%" align="center" valign="middle">
+<b>Developer Tools</b><br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode,vercel&theme=dark&perline=8" height="40"/>
+</td>
+</tr>
+</table>
 </div>
 
 ---
