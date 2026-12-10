@@ -1,16 +1,25 @@
 <div align="center">
 
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr>
+<td width="60%" valign="middle">
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d0500,30:1a0a00,60:2a1200,100:0d0500&height=280&section=header&text=HELLO!&fontSize=62&fontColor=e8a045&animation=twinkling&fontAlignY=45&stroke=c47a20&strokeWidth=2"/>
 
-<img src="https://raw.githubusercontent.com/Saurabh-Code88/Saurabh-Code88/main/assets/oogway1.gif" width="260"/>
+</td>
+<td width="40%" align="center" valign="middle">
 
-## `whoami`
+<img src="https://raw.githubusercontent.com/Saurabh-Code88/Saurabh-Code88/main/assets/oogway1.gif" width="320"/>
 
-<b>Hi, I'm Saurabh Pramanik.</b><br/>
+</td>
+</tr>
+</table>
+
+
+<b>Hi, I'm Saurabh Pramanik.
+
 B.Tech CSE · JIIT '26<br/>
 AI & Backend Engineering · Full-Stack Development
-
-<br/>
 
 Building intelligent applications, reliable backend systems<br/>
 and AI-enabled developer tools.
@@ -18,11 +27,14 @@ and AI-enabled developer tools.
 Interested in agentic AI, distributed systems<br/>
 and product engineering.
 
+</b>
+
 <br/>
 
 <a href="https://github.com/Saurabh-Code88/Portfolio">
-  <img src="https://img.shields.io/badge/PORTFOLIO-e8a045?style=for-the-badge&logo=github&logoColor=1a0a00"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-e8a045?style=for-the-badge&logo=github&logoColor=1a0a00"/>
 </a>
+
 
 </div>
 
@@ -30,7 +42,16 @@ and product engineering.
 
 ## `featured_projects`
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<sub>01 / AGENTIC AI</sub>
+
 ### `ghostapply`
+
 **AI-Powered Job Discovery Engine**
 
 ![Node.js](https://img.shields.io/badge/Node.js-e8a045?style=flat-square&logo=nodedotjs&logoColor=1a0a00)
@@ -38,18 +59,30 @@ and product engineering.
 ![Playwright](https://img.shields.io/badge/Playwright-a05c10?style=flat-square&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-7a3d00?style=flat-square&logoColor=white)
 
-AI-powered job discovery, semantic matching and application workflows.
+Intelligent job discovery, semantic matching and application workflows.
+
+</div>
 
 - Semantic matching with vector embeddings
 - Resume-driven job recommendations
 - Browser automation using Playwright
 - LLM-assisted application personalization
 
+<div align="center">
+
 [![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat-square&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/GhostApply)
 
----
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<sub>02 / APPLIED AI</sub>
 
 ### `customer-support-agent`
+
 **AI Customer Support Agent**
 
 ![AI](https://img.shields.io/badge/Conversational_AI-e8a045?style=flat-square&logoColor=1a0a00)
@@ -58,16 +91,31 @@ AI-powered job discovery, semantic matching and application workflows.
 
 AI-enabled conversational support for customer-facing applications.
 
+</div>
+
 - Automated customer query handling
 - LLM-powered response generation
 - Conversational support workflows
 - AI integration with application logic
 
+<div align="center">
+
 [![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat-square&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/AI-customer-support)
 
----
+</div>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<sub>03 / BACKEND ENGINEERING</sub>
 
 ### `kritique`
+
 **Asynchronous AI Code Review**
 
 ![Node.js](https://img.shields.io/badge/Node.js-e8a045?style=flat-square&logo=nodedotjs&logoColor=1a0a00)
@@ -77,17 +125,22 @@ AI-enabled conversational support for customer-facing applications.
 
 Asynchronous AI-powered code analysis with real-time feedback.
 
+</div>
+
 - Bull/Redis asynchronous processing pipeline
 - Server-Sent Events for streaming feedback
 - Circuit breaker pattern for fault tolerance
 - LLM-powered code analysis
 
-<!-- Replace with your actual repo link -->
-[![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat-square&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88)
+</td>
+<td width="50%" valign="top">
 
----
+<div align="center">
+
+<sub>04 / REAL-TIME SYSTEMS</sub>
 
 ### `collabcode`
+
 **Collaborative Coding Environment**
 
 ![Yjs](https://img.shields.io/badge/Yjs_CRDT-e8a045?style=flat-square&logoColor=1a0a00)
@@ -97,17 +150,25 @@ Asynchronous AI-powered code analysis with real-time feedback.
 
 Real-time collaborative development with conflict-free synchronization.
 
+</div>
+
 - CRDT-based collaborative editing using Yjs
 - Multi-language code execution via Judge0
 - AI-assisted coding hints
 - WebSocket-based presence awareness
 
-<!-- Replace with your actual repo link -->
-[![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat-square&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88)
+</td>
+</tr>
 
----
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<sub>05 / DISTRIBUTED SYSTEMS</sub>
 
 ### `url-shortener`
+
 **Distributed URL Shortener**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-e8a045?style=flat-square&logo=postgresql&logoColor=1a0a00)
@@ -117,17 +178,22 @@ Real-time collaborative development with conflict-free synchronization.
 
 Cache-first URL shortening service designed for horizontal scaling.
 
+</div>
+
 - Redis-backed caching architecture
 - PostgreSQL persistence with Prisma
 - IP-based rate limiting middleware
 - Stateless service design
 
-<!-- Replace with your actual repo link -->
-[![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat-square&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88)
+</td>
+<td width="50%" valign="top">
 
----
+<div align="center">
+
+<sub>06 / CREATIVE ENGINEERING</sub>
 
 ### `portfolio`
+
 **Cinematic Interactive Web Experience**
 
 ![Next.js](https://img.shields.io/badge/Next.js-e8a045?style=flat-square&logo=nextdotjs&logoColor=1a0a00)
@@ -137,19 +203,27 @@ Cache-first URL shortening service designed for horizontal scaling.
 
 An immersive space-themed developer portfolio.
 
+</div>
+
 - Interactive 3D environments with React Three Fiber
 - Cinematic navigation and motion design
 - Responsive layouts and accessibility fallbacks
 - Automated testing and performance optimization
 
+<div align="center">
+
 [![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat-square&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/Portfolio)
 
----
+</div>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
 <a href="https://github.com/Saurabh-Code88?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-1a0a00?style=for-the-badge&logo=github&logoColor=e8a045"/>
+<img src="https://img.shields.io/badge/Explore_All_Repositories-1a0a00?style=for-the-badge&logo=github&logoColor=e8a045"/>
 </a>
 
 </div>
@@ -193,6 +267,7 @@ domain:
 ```
 
 **Key findings**
+
 - Classical Elman neural networks outperformed both quantum reproductions across six global stock indices in our experiments.
 - Equivalent amplitude encoding across Qiskit and Q# did not guarantee equivalent optimization trajectories.
 - Developed an interactive React and Recharts dashboard to visualize comparative NMSE results across datasets.
@@ -203,25 +278,59 @@ domain:
 
 <div align="center">
 
-**Languages**  
-<img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark" height="42"/>
+<b>Languages</b>
 
-**Backend & APIs**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" height="42"/>
+<br/>
 
-**Databases & Infrastructure**  
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,docker&theme=dark&perline=8" height="42"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts&theme=dark"/>
 
-**Frontend & Creative Web**  
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,threejs,tailwind,html,css&theme=dark&perline=8" height="42"/>
+<br/><br/>
 
-**Artificial Intelligence & Machine Learning**  
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" height="42"/>
+<b>Backend & APIs</b>
 
-**Developer Tools**  
-<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode,vercel&theme=dark&perline=8" height="42"/>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
+
+<br/><br/>
+
+<b>Databases & Infrastructure</b>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma,docker&theme=dark&perline=8"/>
+
+<br/><br/>
+
+<b>Frontend & Creative Web</b>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,threejs,tailwind,html,css&theme=dark&perline=8"/>
+
+<br/><br/>
+
+<b>Artificial Intelligence & Machine Learning</b>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
+
+<br/><br/>
+
+
+<br/><br/>
+
+<b>Developer Tools</b>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode,vercel&theme=dark&perline=8"/>
 
 </div>
+
+---
+
 
 ---
 
@@ -244,6 +353,10 @@ domain:
 <a href="mailto:saurabh.work85@gmail.com">
   <img src="https://cdn.simpleicons.org/gmail/e8a045" width="36" height="36"/>
 </a>
+
+<br/><br/>
+
+
 
 <br/><br/>
 
