@@ -49,25 +49,32 @@ and AI-enabled developer tools.
 
 ### `ghostapply`
 
-**AI-Powered Job Discovery Engine**
+**Agentic AI Career Intelligence Platform**
 
 ![Node.js](https://img.shields.io/badge/Node.js-e8a045?style=flat&logo=nodedotjs&logoColor=1a0a00)
+![React](https://img.shields.io/badge/React-d99a35?style=flat&logo=react&logoColor=1a0a00)
 ![pgvector](https://img.shields.io/badge/pgvector-c47a20?style=flat&logo=postgresql&logoColor=1a0a00)
-![Playwright](https://img.shields.io/badge/Playwright-a05c10?style=flat&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-7a3d00?style=flat&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-a05c10?style=flat&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-7a3d00?style=flat&logo=docker&logoColor=white)
 
-Intelligent job discovery, semantic matching and application workflows.
+Multi-agent career intelligence platform combining job discovery,
+semantic retrieval, eligibility-aware matching and personalized
+application preparation.
 
 </div>
 
-- RAG Based Semantic matching with vector embeddings
-- Resume-driven job recommendations
-- Browser automation using Playwright
-- LLM-assisted application personalization
+- Multi-agent orchestration — Hunt, Match, Research & Prepare
+- Hybrid RAG with local embeddings and pgvector
+- Resume-driven matching and eligibility intelligence
+- Multi-provider discovery and persistent application workflows
+- Production deployment on Render and Neon PostgreSQL
 
 <div align="center">
 
+![Release](https://img.shields.io/badge/Release-v4.0.0-e8a045?style=flat&labelColor=1a0a00)
+
 [![Repository](https://img.shields.io/badge/View_Repository-1a0a00?style=flat&logo=github&logoColor=e8a045)](https://github.com/Saurabh-Code88/GhostApply)
+[![Live App](https://img.shields.io/badge/Live_Application-1a0a00?style=flat&logo=render&logoColor=e8a045)](https://ghostapply-lrte.onrender.com/)
 
 </div>
 
